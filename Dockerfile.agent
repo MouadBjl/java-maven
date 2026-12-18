@@ -1,8 +1,7 @@
 
-# Environment used by Jenkins to build Java projects
-FROM maven:3.9.6-eclipse-temurin-8
+# Maven + Java 17
+FROM maven:3.9.6-eclipse-temurin-17
 
-# Install Git
 USER root
 
 RUN apt-get update \
