@@ -1,0 +1,14 @@
+# Maven generated files
+**/target/
+
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+*.iml
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
